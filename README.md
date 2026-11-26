@@ -1,3 +1,3 @@
 # TP Gestion des Conflits
 
-Ceci est mon premier texte.
+Ceci est une modification depuis branche1.
